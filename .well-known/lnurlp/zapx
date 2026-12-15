@@ -1,0 +1,1 @@
+{"tag":"payRequest","callback":"https://coinos.io/api/lnurl/43d75c55-559d-4158-acba-0e3b2cff99f1?amount=220000000#","maxSendable":100000000000,"minSendable":1000,"metadata":"[[\"text/plain\",\"zap receiver\"]]","allowsNostr":true,"nostrPubkey":"1343c81178c9fde639bcba407066a32f7ccabe0e85d45589c5d8ccfdb61c8092","commentAllowed":0}
